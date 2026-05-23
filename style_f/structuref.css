@@ -1,0 +1,123 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+}
+
+.main-page {
+    width: 86%;
+    max-width: 75rem;
+    margin: 0 auto;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.sidebar {
+    float: left;
+    width: 20%;
+    min-height: 42rem;
+    padding: 1rem;
+}
+
+.right-page {
+    float: right;
+    width: 80%;
+}
+
+.site-header {
+    width: 100%;
+    min-height: 16rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-text {
+    text-align: center;
+}
+
+.top-menu {
+    width: 100%;
+    min-height: 2.2rem;
+}
+
+.site-main {
+    width: 100%;
+    min-height: 22rem;
+    padding: 1.2rem;
+}
+
+.content {
+    width: 100%;
+}
+
+.post-header,
+.post-body,
+.post-footer {
+    width: 100%;
+}
+
+.search-block,
+.side-box {
+    width: 100%;
+    margin-bottom: 0.8rem;
+}
+
+.search-block input {
+    width: 100%;
+    margin-top: 0.3rem;
+    margin-bottom: 0.3rem;
+}
+
+.search-block button {
+    display: block;
+}
+
+.side-box {
+    padding-bottom: 0.4rem;
+}
+
+.side-box h3 {
+    width: 100%;
+    padding: 0.35rem;
+}
+
+.side-box p,
+.side-box ul {
+    margin: 0;
+    padding: 0.5rem 0.4rem;
+}
+
+.side-box ul {
+    list-style: none;
+}
+
+.site-footer {
+    clear: both;
+    width: 100%;
+    min-height: 3.5rem;
+    padding: 1rem;
+}
+
+@media (max-width: 800px) {
+    .main-page {
+        width: 96%;
+    }
+
+    .sidebar,
+    .right-page {
+        float: none;
+        width: 100%;
+        min-height: auto;
+    }
+}
